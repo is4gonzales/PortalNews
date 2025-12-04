@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortalNews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>PortalNews</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="esportes.html">Esportes</a></li>
+        <li><a href="natureza.html">Natureza</a></li>
+        <li><a href="gastronomia.html">Gatronomia</a></li>
+        <li><a href="politica.html">Política</a></li>
+        <li><a href="entretenimento.html">Entretenimento</a></li>
+        <li><a href="clima.html">Clima</a></li>
+        <li><a href="contato.html">Contato</a></li>
+         <div class="search-bar">
+  <input type="text" placeholder="Pesquisar...">
+</div>
+    </ul>
+    </nav>
+</header>
+<div class="open-sidebar-btn" onclick="toggleSidebar()">☰</div>
+
+<aside id="sidebar">
+    <div class="sidebar-header">
+        <h2>PortalNews</h2>
+        <span class="close-sidebar-btn" onclick="toggleSidebar()">×</span>
+    </div>
+
+    <nav class="sidebar-menu">
+        <a href="#">Início</a>
+        <a href="#">Esportes</a>
+        <a href="#">Natureza</a>
+        <a href="#">Gastronomia</a>
+        <a href="#">Política</a>
+        <a href="#">Entretenimento</a>
+        <a href="#">Clima</a>
+        <a href="#">Contato</a>
+    </nav>
+</aside>
+
+ <main class="news-container">
+
+    <article class="main-article">
+      <img src="politica.not.avif" alt="Noticias">
+      <strong><h1>Bolsonaro preso: PF pede 'celeridade' a bombeiros do DF em eventual atendimento médico</h1></strong>
+       <p><strong> Grupamento do Corpo de Bombeiros do DF fica a 700 metros do prédio da PF onde Bolsonaro está preso desde 22 de novembro. Médicos do ex-presidente têm acesso livre ao edifício.</strong></p>
+      <p class="date">Publicado em 01 de Dezembro de 2025</p>
+     
+    <p>
+       A Superintendência da Polícia Federal em Brasília pediu ao Corpo 
+       de Bombeiros "celeridade" no em eventual atendimento médico ao 
+       ex-presidente Jair Bolsonaro – preso desde 22 de novembro e
+       cumprindo a pena de <strong>27 anos e três meses de prisão</strong> por golpe de
+       Estado.
+    </p>
+    <p>
+        Em ofício do último dia 27, a Polícia Federal afirmou que a 
+        "solicitação se dá em razão de seu estado de saúde".
+    </p> 
+    <p>
+        O pedido foi direcionado ao 15° Grupamento de Bombeiro Militar, 
+        que fica a 700 metros do prédio da Superintendência.
+    </p>
+    <p>
+      <strong>Na prisão, Bolsonaro tem direito a acompanhamento médico 24 horas,
+        além de que seus médicos particulares também podem entrar na PF
+         sem necessidade de autorização prévia.</strong>
+    </p>
+    <p>
+       O Corpo de Bombeiros afirmou que todos da unidade foram orientados
+       sobre o procedimento a ser adotado para garantir agilidade em caso
+        de necessidade de atendimento imediato.
+    </p>
+    </article>
+
+    <aside class="recent-news">
+      <h2>Últimas notícias</h2>
+      <ul>
+        <li>
+          <a href="#">Filhos de Jair Bolsonaro entram em colisão com Michelle após ex-primeira-dama criticar o PL</a>
+          <span>01/12/2025</span>
+        </li>
+        <li>
+          <a href="#">Contran aprova novas regras da CNH e acaba com aulas obrigatórias em autoescolas</a>
+          <span>01/12/2025</span>
+        </li>
+        <li>
+          <a href="#">Maduro descumpre ultimato de Trump para deixar a Venezuela e tem pedidos rejeitados pelos EUA, diz agência</a>
+          <span>01/12/2025</span>
+        </li>
+      </ul>
+    </aside>
+
+    <section class="new-post">
+      <h2>Comentarios</h2>
+      <form class="post-form">
+        <textarea placeholder="Escreva aqui seu comentario..."></textarea>
+        <div class="post-actions">
+          <label for="imgUpload" class="upload-btn"><i class="fa fa-image"></i> Adicionar imagem</label>
+          <input type="file" id="imgUpload" hidden>
+          <button type="submit" class="publish-btn">Publicar</button>
+        </div>
+      </form>
+    </section>
+
+    
+
+    <article class="post">
+      <div class="post-header">
+        <img src="foto de perfil_politica.jpg" alt="foto de Perfil">
+        <div>
+          <h3>@</h3>
+           <span>Publicado em 28 de Novembro de 2025</span>
+        </div>
+      </div>
+      <p>Sério, virou novela já. Ele já tem médico 24h, e ainda 
+        pedem mais “prioridade”. Enquanto isso, gente comum espera 
+        horas por atendimento. Parece tratamento diferenciado demais😒</p>
+       
+    
+      <div class="post-footer">
+        <button><i class="fa-regular fa-heart"></i> 🩷 Curtir</button>
+        <button><i class="fa-regular fa-comment"></i>💭 Comentar</button>
+        <button><i class="fa-solid fa-share"></i>📤 Compartilhar</button>
+      </div>
+    </article>
+
+    
+    </main>
+
+ <footer>
+    <p>© PortalNews</p>
+  </footer>
+
+</body>
+</html> 

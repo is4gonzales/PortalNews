@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortalNews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>PortalNews</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="esportes.html">Esportes</a></li>
+        <li><a href="natureza.html">Natureza</a></li>
+        <li><a href="gastronomia.html">Gatronomia</a></li>
+        <li><a href="politica.html">Política</a></li>
+        <li><a href="entretenimento.html">Entretenimento</a></li>
+        <li><a href="clima.html">Clima</a></li>
+        <li><a href="contato.html">Contato</a></li>
+         <div class="search-bar">
+  <input type="text" placeholder="Pesquisar...">
+  <button><i class="fa fa-search"></i></button>
+</div>
+    </ul>
+    </nav>
+</header>
+
+<div class="open-sidebar-btn" onclick="toggleSidebar()">☰</div>
+
+<aside id="sidebar">
+    <div class="sidebar-header">
+        <h2>PortalNews</h2>
+        <span class="close-sidebar-btn" onclick="toggleSidebar()">×</span>
+    </div>
+
+    <nav class="sidebar-menu">
+        <a href="#">Início</a>
+        <a href="#">Esportes</a>
+        <a href="#">Natureza</a>
+        <a href="#">Gastronomia</a>
+        <a href="#">Política</a>
+        <a href="#">Entretenimento</a>
+        <a href="#">Clima</a>
+        <a href="#">Contato</a>
+    </nav>
+</aside>
+
+  <main class="news-container">
+
+    <article class="main-article">
+      <img src="naturezaIMG.jpeg" alt="Noticias">
+      <strong><h1>Ciclone se forma no litoral do Sudeste e traz risco de chuvas fortes nesta terça</h1></strong>
+       <p><strong> Sistema pode provocar temporais de até 200mm no Espírito Santo, Rio de Janeiro e no norte de Minas Gerais.</strong></p>
+      <p class="date">Publicado em 25 de Novembro de 2025</p>
+     
+    <p>
+      O sistema começou a atuar desde a última segunda-feira e já 
+      provocou destruição em Santa Catarina.
+    </p>
+    <p>
+      A formação do ciclone próximo à costa do Rio de Janeiro e de 
+      São Paulo deve intensificar as <strong>instabilidades</strong> desde cedo nesta 
+      terça.
+    </p> 
+    <p>
+       As pancadas de chuva começam já no início da manhã pelo litoral, 
+       nordeste paulista e divisa com o sul de Minas Gerais.
+    </p>
+    <p>
+       Ao longo do dia, a chuva ganha força no litoral paulista,
+        Rio de Janeiro, Espírito Santo e metade norte mineira, 
+        com risco de temporais especialmente no território capixaba,
+        norte de Minas e no estado do Rio.
+    </p>
+
+   <p>
+       Os meteorologistas alertam para acumulados que podem variar entre 
+       <strong>100 mm e 200 mm</strong> em pontos isolados, o que pode causar inundações e 
+       deslizamentos.
+    </p>
+     
+     <p>
+       No Sul, o avanço desse sistema vem depois de dias de <strong>chuva 
+        forte</strong> e já muda o padrão em boa parte da região: o tempo fica 
+        mais estável
+        em quase todo o Paraná, Santa Catarina e Rio Grande do Sul,
+         com sol entre nuvens e chuva concentrada principalmente no 
+         litoral e no leste paranaense e catarinense, além do nordeste e
+          de áreas do interior gaúcho.
+    </p>
+
+    </article>
+
+    
+    <aside class="recent-news">
+      <h2>Últimas notícias</h2>
+      <ul>
+        <li>
+          <a href="#">Fotógrafo flagra leopardo brincando com besouro 
+            rola-bosta e viraliza
+</a>
+          <span>12/10/2025</span>
+        </li>
+        <li>
+          <a href="#">Espécies de sapos chocam cientistas ao pularem 
+            etapas da evolução
+</a>
+          <span>05/10/2025</span>
+        </li>
+        <li>
+          <a href="#">Qual o tamanho de um tsunami? Tire dúvidas sobre o 
+            fenômeno
+</a>
+          <span>01/10/2025</span>
+        </li>
+      </ul>
+    </aside>
+
+    <section class="new-post">
+      <h2>Comentarios</h2>
+      <form class="post-form">
+        <textarea placeholder="Escreva aqui seu comentario..."></textarea>
+        <div class="post-actions">
+          <label for="imgUpload" class="upload-btn"><i class="fa fa-image"></i> Adicionar imagem</label>
+          <input type="file" id="imgUpload" hidden>
+          <button type="submit" class="publish-btn">Publicar</button>
+        </div>
+      </form>
+    </section>
+
+    
+
+    <article class="post">
+      <div class="post-header">
+        <img src="foto de perfil_chuva.jpg" alt="foto de Perfil">
+        <div>
+          <h3>@maria_aparecida1987</h3>
+           <span>Publicado em 28 de Novembro de 2025</span>
+        </div>
+      </div>
+      <p>Nossa, já passei por umas chuvas fortes e sei como assusta. 
+        Tomara que o pessoal dessas áreas fique atento, porque esse 
+        ciclone promete muita água mesmo. Espero que todo mundo fique bem.</p>
+       
+    
+      <div class="post-footer">
+        <button><i class="fa-regular fa-heart"></i> 🩷 Curtir</button>
+        <button><i class="fa-regular fa-comment"></i>💭 Comentar</button>
+        <button><i class="fa-solid fa-share"></i>📤 Compartilhar</button>
+      </div>
+    </article>
+
+
+  </main>
+
+    <footer>
+    <p>© PortalNews</p>
+  </footer>
+
+</body>
+</html> 

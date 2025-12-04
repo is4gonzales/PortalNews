@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PortalNews — Início</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>PortalNews</h1>
+
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="esportes.html">Esportes</a></li>
+        <li><a href="natureza.html">Natureza</a></li>
+        <li><a href="gastronomia.html">Gastronomia</a></li>
+        <li><a href="politica.html">Política</a></li>
+        <li><a href="entretenimento.html">Entretenimento</a></li>
+        <li><a href="clima.html">Clima</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+
+      <div class="search-bar" role="search" aria-label="Pesquisar no site">
+      <input type="text" id="q" placeholder="Pesquisar...">
+    </div>
+  </div>
+</header>
+
+<div class="open-sidebar-btn" onclick="toggleSidebar()">☰</div>
+
+<aside id="sidebar">
+    <div class="sidebar-header">
+        <h2>PortalNews</h2>
+        <span class="close-sidebar-btn" onclick="toggleSidebar()">×</span>
+    </div>
+
+    <nav class="sidebar-menu">
+        <a href="#">Início</a>
+        <a href="#">Esportes</a>
+        <a href="#">Natureza</a>
+        <a href="#">Gastronomia</a>
+        <a href="#">Política</a>
+        <a href="#">Entretenimento</a>
+        <a href="#">Clima</a>
+        <a href="#">Contato</a>
+    </nav>
+</aside>
+
+<section class="hero" role="region" aria-label="Destaque principal">
+  <div class="hero-inner container">
+    <div style="flex:1;">
+      <h2>Notícias, análises e entretenimento — tudo em um só lugar</h2>
+      <p>Fique por dentro das nossas noticias - PortalNews notícia confiável aqui!</p>
+      <br><br>
+      <p>De seu Feedback aqui ⬇</p>
+      <a href="contato.html" class="btn-cta" style="display:inline-block; margin-top:12px; background:#fff; color:var(--primary); padding:10px 16px; border-radius:10px; font-weight:700; text-decoration:none;">Entrar em contato</a>
+    </div>
+  
+    </div>
+  </div>
+</section>
+
+
+<section class="card-noticia-container" aria-label="Destaques">
+  <article class="card-noticia">
+    <img src="futebol_capa.jpg" alt="Esportes - Virada" width="1200" height="600">
+    <div class="conteudo">
+      <h3>Esportes</h3>
+      <p>Palmeiras vira contra o rival em jogo polêmico; STJD faz apuração.</p>
+      <a class="botao" href="esportes.html">Ler mais</a>
+    </div>
+  </article>
+
+  <article class="card-noticia">
+    <img src="natureza_capa.jpg" alt="Ciclone no Sudeste" width="1200" height="600">
+    <div class="conteudo">
+      <h3>Natureza</h3>
+      <p>Risco de temporais e acumulados elevados em pontos isolados.</p>
+      <a class="botao" href="natureza.html">Ler mais</a>
+    </div>
+  </article>
+
+  <article class="card-noticia">
+    <img src="receita_capa.jpg" alt="Receitas" width="1200" height="600">
+    <div class="conteudo">
+      <h3>Gastronomia</h3>
+      <p>Receitas para o dia a dia.</p>
+      <a class="botao" href="gastronomia.html">Ler mais</a>
+    </div>
+  </article>
+
+  <article class="card-noticia">
+    <img src="entretenimento.jpg" alt="Filmes em alta" width="1200" height="600">
+    <div class="conteudo">
+      <h3>Assuntos do momento</h3>
+      <p>O que o público anda comentando.</p>
+      <a class="botao" href="entretenimento.html">Ler mais</a>
+    </div>
+  </article>
+
+  <article class="card-noticia">
+    <img src="politica_capa.jpg" alt="Política - Debate" width="1200" height="600">
+    <div class="conteudo">
+      <h3>Política</h3>
+      <p>As repercussões das decisões recentes na política nacional.</p>
+      <a class="botao" href="politica.html">Ler mais</a>
+    </div>
+  </article>
+
+  <article class="card-noticia">
+    <img src="tempo_capa.jpg" alt="Clima e previsão" width="1200" height="600">
+    <div class="conteudo">
+      <h3>Previsão do tempo</h3>
+      <p>Alertas e avisos para regiões do país.</p>
+      <a class="botao" href="clima.html">Ler mais</a>
+    </div>
+  </article>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© PortalNews</p>
+  </div>
+</footer>
+
+<script>
+  function toggleSidebar(){
+    const sb = document.getElementById('sidebar');
+    sb.classList.toggle('open');
+    const hidden = sb.getAttribute('aria-hidden') === 'true';
+    sb.setAttribute('aria-hidden', String(!hidden));
+  }
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    const q = document.getElementById('q').value.trim().toLowerCase();
+    document.querySelectorAll('.card-noticia h3').forEach(h=>{
+      const card = h.closest('.card-noticia');
+      card.style.display = (q && !h.textContent.toLowerCase().includes(q)) ? 'none' : '';
+    });
+  });
+</script>
+
+</body>
+</html>

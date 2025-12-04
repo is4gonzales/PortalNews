@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortalNews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>PortalNews</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="esportes.html">Esportes</a></li>
+        <li><a href="natureza.html">Natureza</a></li>
+        <li><a href="gastronomia.html">Gatronomia</a></li>
+        <li><a href="politica.html">Política</a></li>
+        <li><a href="entretenimento.html">Entretenimento</a></li>
+        <li><a href="clima.html">Clima</a></li>
+        <li><a href="contato.html">Contato</a></li>
+         <div class="search-bar">
+  <input type="text" placeholder="Pesquisar...">
+</div>
+    </ul>
+    </nav>
+</header>
+<div class="open-sidebar-btn" onclick="toggleSidebar()">☰</div>
+
+<aside id="sidebar">
+    <div class="sidebar-header">
+        <h2>PortalNews</h2>
+        <span class="close-sidebar-btn" onclick="toggleSidebar()">×</span>
+    </div>
+
+    <nav class="sidebar-menu">
+        <a href="#">Início</a>
+        <a href="#">Esportes</a>
+        <a href="#">Natureza</a>
+        <a href="#">Gastronomia</a>
+        <a href="#">Política</a>
+        <a href="#">Entretenimento</a>
+        <a href="#">Clima</a>
+        <a href="#">Contato</a>
+    </nav>
+</aside>
+
+
+ <header>
+        <h1>Clima 7 — Notícias Climáticas</h1>
+        <p>As principais atualizações sobre tempo, alertas e fenômenos naturais</p>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="news-container">
+
+        <!-- NOTÍCIA PRINCIPAL -->
+        <article class="main-article">
+            <img src="tempestade.jpg" 
+                 alt="Imagem de tempestade no litoral">
+
+            <h2>Tempestade intensa avança pelo litoral e deixa cidades em alerta</h2>
+            <span class="date">Atualizado em 03/12/2025 às 12h40</span>
+
+            <p>
+                Uma frente fria ganhou força durante a madrugada e agora avança pelo litoral sudeste, trazendo 
+                <strong>ventos acima de 90 km/h</strong> e acumulados de chuva que podem ultrapassar 120mm em 24h.
+            </p>
+
+            <p>
+                A Defesa Civil emitiu alerta laranja para algumas cidades, e orienta os moradores a reforcem cuidados com 
+                áreas de risco. Meteorologistas explicam que o sistema está associado a um corredor de umidade vindo da 
+                Amazônia, potencializando <em>instabilidade severa</em> em toda região.
+            </p>
+
+            <h3>Mapa da tempestade (ao vivo)</h3>
+            <iframe 
+                src="https://embed.windy.com/embed2.html" 
+                frameborder="0" 
+                class="windy-map"></iframe>
+
+            <h3>Previsão das próximas horas</h3>
+
+            <table>
+                <tr>
+                    <th>Horário</th>
+                    <th>Temperatura</th>
+                    <th>Probabilidade de Chuva</th>
+                    <th>Vento</th>
+                </tr>
+                <tr>
+                    <td>14h</td>
+                    <td>27°C</td>
+                    <td>70%</td>
+                    <td>42 km/h</td>
+                </tr>
+                <tr>
+                    <td>16h</td>
+                    <td>25°C</td>
+                    <td>80%</td>
+                    <td>55 km/h</td>
+                </tr>
+                <tr>
+                    <td>18h</td>
+                    <td>23°C</td>
+                    <td>90%</td>
+                    <td>62 km/h</td>
+                </tr>
+            </table>
+        </article>
+
+        <!-- LADO DIREITO - NOTÍCIAS RÁPIDAS -->
+        <aside class="side-news">
+            <h3>Últimas Atualizações</h3>
+
+            <div class="side-card">
+                <h4>Frio repentino atinge o sul</h4>
+                <p>Regiões registram queda de até 12°C em poucas horas.</p>
+            </div>
+
+            <div class="side-card">
+                <h4>Baixa umidade no centro-oeste</h4>
+                <p>Níveis chegam a 25% e podem causar problemas respiratórios.</p>
+            </div>
+
+            <div class="side-card">
+                <h4>Alerta de granizo</h4>
+                <p>Cidades do interior de SP podem registrar pancadas isoladas.</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+    <p>© PortalNews</p>
+  </footer>
+
+</body>
+</html> 
